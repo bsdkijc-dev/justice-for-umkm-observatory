@@ -5,7 +5,8 @@ type: software
 authors:
   - family-names: Mustafa
     given-names: Cecep
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 version: "1.0.0"
 date-released: "2026-11-23"
 license: MIT
@@ -17,3 +18,10 @@ keywords:
   - legal empirical research
   - judicial policy
   - small business resilience
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13596972"
+    description: "Kaggle dataset: Justice for UMKM Observatory Synthetic Pilot v1"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/justice-for-umkm-observatory"
+    description: "GitHub repository"
